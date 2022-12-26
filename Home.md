@@ -1,8 +1,7 @@
 # 1일차 라우팅 초본 요청 path
 
 ## Main 페이지
-* Get / 
- - test
+* Get / * test
 
 ## Board
 
