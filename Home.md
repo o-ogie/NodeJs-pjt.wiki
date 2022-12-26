@@ -38,7 +38,7 @@
 
 
 ## Admin
-* Get /mgUser => 유저관리 라우터
+* Get /mgUser => 유저관리
 
     - Post /search => 회원이름으로 검색
 
@@ -48,7 +48,8 @@
 
     - Post /usrMod => 회원정보수정(회원정보, 권한Level)
 
-* /mgBoard => 게시글관리 
+* /mgBoard => 게시글관리
+
     - Post /search => 회원이름, 게시글 검색
 
     - Get /viewDel => 게시글 삭제
