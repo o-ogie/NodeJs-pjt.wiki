@@ -1,9 +1,33 @@
 ### `22.12.26`<br>
 * 세욱
-
+<br>
+:blush: To-do :
+<br>
+<br>
+:+1: Done :
+<br>
+<br>
+:black_circle: Issue :
+<br>
+<br>
+:receipt: review :
+<br>
+<br>
 
 * 정민
-
+<br>
+:blush: To-do :
+<br>
+<br>
+:+1: Done :
+<br>
+<br>
+:black_circle: Issue :
+<br>
+<br>
+:receipt: review :
+<br>
+<br>
 
 * 홍태
 <br>
