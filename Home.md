@@ -1,6 +1,12 @@
 ## 1일차 라우팅 초본
 **요청 path**
 
+### Main 페이지
+
+
+
+### Board
+
 * `/board` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /list <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /write <br>
@@ -8,6 +14,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp; /modify <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /delete <br>
 
+
+### User
 * `/user` <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /login (get) <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /login (post) <br>
@@ -17,6 +25,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; /logout <br>
 
 
+### Admin
 * `/admin`<br>
 &nbsp;&nbsp;&nbsp;&nbsp; /mgUser => 유저관리 <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /info => 회원정보보기<br>
