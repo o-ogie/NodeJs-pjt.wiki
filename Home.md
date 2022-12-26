@@ -2,27 +2,27 @@
 **요청 path**
 
 * `/board` <br>
-    /list<br>
-    /write<br>
-    /view<br>
-    /modify<br>
-    /delete<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/list<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/write<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/view<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/modify<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/delete<br>
 
 * `/user`<br>
-    /login (get)<br>
-    /login (post)<br>
-    /join (get)<br>
-    /join (post)<br>
-    /profile<br>
-    /logout<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/login (get)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/login (post)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/join (get)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/join (post)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/profile<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/logout<br>
 
 * `/admin`<br>
-    /mgUser<br>
-        /info<br>
-        /usrBan<br>
-        /usrMod<br>
-        /usrAcc<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/mgUser<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/info<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/usrBan<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/usrMod<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/usrAcc<br>
 
-    /mgBoard
-        /viewDel
-        /viewMod
+&nbsp;&nbsp;&nbsp;&nbsp;/mgBoard
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/viewDel
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/viewMod
