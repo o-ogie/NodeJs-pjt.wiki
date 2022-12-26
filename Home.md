@@ -1,8 +1,12 @@
-# 1일차 라우팅 초본
-**요청 path**
+# 1일차 라우팅 초본 요청 path
 
 ## Main 페이지
+Get / 
+This is a normal paragraph:
 
+    This is a code block.
+    
+end code block.
 
 
 ## Board
