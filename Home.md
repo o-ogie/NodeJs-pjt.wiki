@@ -50,7 +50,6 @@
 
         - Post /usrMod => 회원정보수정(회원정보, 권한Level)
 <br>
-
     - Get /Board => 게시글관리
 
         - Post /search => 회원이름, 게시글 검색
