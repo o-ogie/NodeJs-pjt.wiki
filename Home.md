@@ -38,20 +38,23 @@
 
 
 ## Admin
-* Get /mgUser => 유저관리
+* Get /manage
 
-    - Post /search => 회원이름으로 검색
+    - Get /User => 유저관리
 
-    - Get /info => 회원정보보기
+        - Post /search => 회원이름으로 검색
 
-    - Post /usrBan => 회원이용제한
+        - Get /info => 회원정보보기
 
-    - Post /usrMod => 회원정보수정(회원정보, 권한Level)
+        - Post /usrBan => 회원이용제한
 
-* /mgBoard => 게시글관리
+        - Post /usrMod => 회원정보수정(회원정보, 권한Level)
+<br>
 
-    - Post /search => 회원이름, 게시글 검색
+    - Get /Board => 게시글관리
 
-    - Get /viewDel => 게시글 삭제
+        - Post /search => 회원이름, 게시글 검색
 
-    - Post /viewMod => 게시글 수정
+        - Get /viewDel => 게시글 삭제
+
+        - Post /viewMod => 게시글 수정
