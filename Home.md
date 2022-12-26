@@ -2,7 +2,7 @@
 
 ## Main 페이지
 * Get / 
-* test
+ * test
 
 ## Board
 
