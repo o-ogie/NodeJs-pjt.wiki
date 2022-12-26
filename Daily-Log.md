@@ -7,6 +7,17 @@
 
 * 홍태
 <br>
+:blush: To-do :
+<br>
+<br>
+:+1: Done :
+<br>
+<br>
+:black_circle: Issue :
+<br>
+<br>
+:receipt: review :
+<br>
 <br>
 
 ### `22.12.27`<br>
