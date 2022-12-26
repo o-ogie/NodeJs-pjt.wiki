@@ -1,7 +1,9 @@
 ### `22.12.26 (1일차)`<br>
 * 세욱
 <br>
-:blush: To-do :
+:blush: To-do : 
+* 라우터 파악,역한 분담, 팀 회의 진행하기.
+* index.html 틀 구상하고 만들기.
 <br>
 <br>
 :+1: Done :
