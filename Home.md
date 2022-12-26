@@ -38,16 +38,19 @@
 
 
 ## Admin
-* /mgUser => 유저관리 
+* Get /mgUser => 유저관리 라우터
 
-* /info => 회원정보보기
+    - Post /search => 회원이름으로 검색
 
-* /usrBan => 회원이용제한
+    - Get /info => 회원정보보기
 
-* /usrMod => 회원정보수정(회원정보, 권한Level)
+    - Post /usrBan => 회원이용제한
+
+    - Post /usrMod => 회원정보수정(회원정보, 권한Level)
 
 * /mgBoard => 게시글관리 
+    - Post /search => 회원이름, 게시글 검색
 
-* /viewDel => 게시글 삭제
+    - Get /viewDel => 게시글 삭제
 
-* /viewMod => 게시글 수정
+    - Post /viewMod => 게시글 수정
