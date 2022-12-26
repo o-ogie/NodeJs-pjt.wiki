@@ -40,7 +40,7 @@
 ## Admin
 * Get /manage
 
-    - Get /User => 유저관리
+    - Get /user => 유저관리
 
         - Post /search => 회원이름으로 검색
 
@@ -51,7 +51,7 @@
         - Post /usrMod => 회원정보수정(회원정보, 권한Level)
 
 
-    - Get /Board => 게시글관리
+    - Get /board => 게시글관리
 
         - Post /search => 회원이름, 게시글 검색
 
