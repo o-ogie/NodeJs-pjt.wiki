@@ -9,7 +9,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp; /delete <br>
 
 * `/user` <br>
-
 &nbsp;&nbsp;&nbsp;&nbsp; /login (get) <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /login (post) <br>
 &nbsp;&nbsp;&nbsp;&nbsp; /join (get) <br>
@@ -19,7 +18,6 @@
 
 
 * `/admin`<br>
-
 &nbsp;&nbsp;&nbsp;&nbsp; /mgUser => 유저관리 <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /info => 회원정보보기<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /usrBan => 회원이용제한<br>
