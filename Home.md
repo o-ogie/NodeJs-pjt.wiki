@@ -48,7 +48,7 @@
 
         - Post /usrBan => 회원이용제한
 
-        - Post /usrMod => 회원정보수정(회원정보, 권한Level)<br>
+        - Post /usrMod => 회원정보수정(회원정보, 권한Level)
 
 
     - Get /Board => 게시글관리
