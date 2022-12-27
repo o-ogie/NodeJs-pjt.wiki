@@ -3,12 +3,12 @@
 <br>
 :blush: To-do : 
 
-    * 라우터 파악,역한 분담, 팀 회의 진행하기.
-    * index.html 틀 구상하고 만들기.
+    * 1. 라우터 파악,역한 분담, 팀 회의 진행하기.
+    * 2. index.html 틀 구상하고 만들기.
 
 <br>
 <br>
-:+1: Done :
+:+1: Done : 1번완료, 2번 미완..
 <br>
 <br>
 :black_circle: Issue :
