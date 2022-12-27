@@ -58,3 +58,16 @@
         - Get /viewDel => 게시글 삭제
 
         - Post /viewMod => 게시글 수정
+
+DB
+CREATE TABLE user 
+(user_id varchar(50) NOT NULL PRIMARY KEY,
+user_pw varchar(50) NOT NULL,
+user_name varchar(50) NOT NULL,
+nickname varchar(50) UNIQUE NOT NULL,
+birth varchar(50) NOT NULL,
+gender varchar(2) NOT NULL,
+phone varchar(15) NOT NULL,
+tel varchar(15),
+date datetime DEFAULT CURRENT_TIMESTAMP,
+level int(2) DEFAULT 3);
