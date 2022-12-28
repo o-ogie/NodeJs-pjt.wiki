@@ -151,24 +151,25 @@
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
-    * 1. <br><br>
+    * 1. User/Login , User/Join , User/Profile 화면구성 및 기능구현완료 <br><br>
 <br>
 <br>
 :+1: Done :<br><br>
-    * 1. <br><br>
+    * 1. User/Login , User/Join 화면구성 및 메인페이지와 연동완료<br><br>
 <br>
 <br>
 :black_circle: Issue :<br><br>
-    *  <br><br>
-    * <br><br>
-
+    *  DB에서 값을 가져와 Cookie로 저장하여 사용하는데 한글은 외계어처럼(%2314%@31%%!@) 되어서 에러가 있었다<br><br>
+    *  민수님 팀에서도 동일한 문제가있어서 조언을 받았다<br><br>
+    *  세욱님이 encoded/decoded를 사용하여 해결하였다<br><br>
+    *  작업만 생각하다보니 자꾸 commit을 까먹는다 내일은 잘해야지<br><br>
 <br>
 <br>
 :receipt: review :<br><br>
-    * <br><br>
-    * <br><br>
-    * <br><br>
-    * 
+    * 점점 바보가 되어가는거같다 값을 사용하려고 형변환하며 조작하는데<br><br>
+    * 아무것도 기억이 안나서 세욱님에게 1:1강의를 받았다<br><br>
+    * 디자인은 너무어렵다<br><br>
+    * 뭘 하는거같긴한데 하는게 없는거같다..<br><br>
 <br>
 <br>
 ***
