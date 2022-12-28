@@ -61,7 +61,25 @@
 
 ### `22.12.27 (2일차)`<br>
 * 세욱
+<br>
+:blush: To-do : 
 
+    1. user login,join, logout구현.
+
+
+<br>
+<br>
+:+1: Done : 1번완료
+<br>
+<br>
+:black_circle: Issue : 
+    여전히 index페이지 만드는게 너무 어렵다.
+<br>
+<br>
+:receipt: review : 
+    시간분배를 잘 못한 탓에 admin을 일단 과감히 버리고 user쪽으로 투입하기로 했다. 지금까지 자기 할것 만 하고 너무 생각없이 한 것 같다.
+<br>
+<br>
 
 * 정민
 
