@@ -134,7 +134,9 @@
 
 <br>
 <br>
-:+1: Done :
+:+1: Done : 
+
+    1. 쿠키에 로그인 정보들 저장하고 개체화 하기 + JOSN형식으로 저장 + 한글 인코딩까지.
 <br>
 <br>
 :black_circle: Issue :
