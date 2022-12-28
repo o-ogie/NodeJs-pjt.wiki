@@ -114,3 +114,27 @@
 <br>
 <br>
 
+### `22.12.28 (3일차)`<br>
+* 세욱
+<br>
+:blush: To-do : 
+
+    1. 쿠키에 로그인 정보들 저장하고 객체화하기.
+    2. writepage 구현
+    3. view페이지 write 글쓴것 보이기까지만 구현하기.
+    4. list페이지 작성글 리스트 DB에서 가져와서 출력까지
+
+
+
+<br>
+<br>
+:+1: Done :
+<br>
+<br>
+:black_circle: Issue :
+<br>
+<br>
+:receipt: review : 
+<br>
+<br>
+
