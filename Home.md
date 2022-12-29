@@ -59,7 +59,7 @@
 
         - Post /viewMod => 게시글 수정
 
-    DB
+    `DB
     CREATE TABLE user (
     user_id varchar(50) NOT NULL PRIMARY KEY,
     user_pw varchar(50) NOT NULL,
@@ -71,4 +71,4 @@
     tel varchar(15),
     date datetime DEFAULT CURRENT_TIMESTAMP,
     level int(2) DEFAULT 3
-    );
+    );`
