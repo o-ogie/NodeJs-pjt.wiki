@@ -26,16 +26,18 @@
 
 * ### 정민
 <br>
-:blush: To-do :
+:blush: To-do : 게시판구현 담당을 맡음 1.board router 체크 및 관련 폴더,파일 생성 2.GET요청시 각 라우터 마다 res.render() 구현 3.server <-> mysql 응답구조 공부
 <br>
 <br>
-:+1: Done :
+:+1: Done : 1,2완료! 3추가공부 필요.
 <br>
 <br>
 :black_circle: Issue :
 <br>
 <br>
-:receipt: review :
+:receipt: review : 
+* 아직 controller - services - repository 구조에서 각 역활이 와닿지 않음.
+* git을 간만에 쓰니까 기억이 잘 나지 않았음.<br><br>
 <br>
 <br>
 
@@ -99,6 +101,22 @@
 
 
 * ### 정민
+<br>
+:blush: To-do : 1.mysql응답구조 확실히 파악하기 2.crud// c구현해보기
+<br>
+<br>
+:+1: Done : 1.흐름파악완료 2.미완성..
+<br>
+<br>
+:black_circle: Issue :글 작성완료시 mysql에 데이터가 담기긴하나 어떤 내용을 입력하더라도 subject엔 0 content엔 null 값이 담김
+<br>
+<br>
+:receipt: review : 
+* node를 배우기 전 crud게시판 수업 때 공부를 안했어서 더 어렵게 느껴지는 것 같음.
+* 왜 콜백함수로 이루어지는 지 controller, service, repository 로 나눠서 하는 이유가 뭔지 어느정도 납득은 됐다.
+* 팀원들이 도움을 많이 줬다. 좀 더 분발해야 겠다.
+<br>
+<br>
 
 
 
@@ -165,7 +183,20 @@
 
 
 * ### 정민
-
+<br>
+:blush: To-do : 1.mysql에 내가 입력한 값으로 데이터 담기게 하기 2.view페이지 구현하기 3.list페이지 구현하기
+<br>
+<br>
+:+1: Done : 1,2완료! 3 미완성.
+<br>
+<br>
+:black_circle: Issue : 리스트페이지에서 랜더링은 되는데 데이터값이 표현이 안됐다. 오류메세지도 안떴고 한참을 해매다가 html에서 {% for item in list } 마지막에 %을 안붙여서 표현이 안됐었다..
+<br>
+<br>
+:receipt: review : 
+* 각 라우터마다 index를 어떻게 주고 받아야 할지 감이 잡힘.
+* 오늘도 역시 팀원들의 도움이 큼.. 혼자서는 아직 못하겠다.
+* 전 기수 코드를 참고하려고 하니까 오히려 더 꼬이고 틀에 박히는 것 같다.
 
 * ### 홍태
 <br>
