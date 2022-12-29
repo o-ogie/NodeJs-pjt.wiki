@@ -202,7 +202,8 @@
     1. index page 게시판 공지사항가는 a태그 css 꾸미고 사진 때려 넣기.
     2. board node list, delete, modify 도와서 끝내기.
     -----------이후 된다면------------
-    3. index page css다듬기... 퀵메뉴 한번 구현해보기.
+    3. index page css다듬기... 
+        - 자동 슬라이드 버튼 누를때 시간 초기화하기.
 
 
 <br>
