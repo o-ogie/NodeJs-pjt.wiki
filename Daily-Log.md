@@ -8,13 +8,19 @@
 
 <br>
 <br>
-:+1: Done : 1번완료, 2번 미완..
+:+1: Done : 
+
+    1번완료, 2번 미완..
+
 <br>
 <br>
 :black_circle: Issue :
 <br>
 <br>
-:receipt: review : 디자인하는 것 자체에 너무 힘듬을 느낌....
+:receipt: review : 
+
+    디자인하는 것 자체에 너무 힘듬을 느낌....
+
 <br>
 <br>
 
