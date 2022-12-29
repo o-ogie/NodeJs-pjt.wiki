@@ -192,3 +192,36 @@
 <br>
 <br>
 ***
+
+
+### `22.12.29 (4일차)`<br>
+* ### 세욱
+<br>
+:blush: To-do : 
+
+    1. index page 게시판 공지사항가는 a태그 css 꾸미고 사진 때려 넣기.
+    2. board node list, delete, modify 도와서 끝내기.
+    -----------이후 된다면------------
+    3. index page css다듬기... 퀵메뉴 한번 구현해보기.
+
+
+<br>
+<br>
+:+1: Done : 
+
+    
+
+<br>
+<br>
+:black_circle: Issue : 
+
+    
+
+<br>
+<br>
+:receipt: review : 
+
+    
+
+<br>
+<br>
