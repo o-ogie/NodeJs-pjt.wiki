@@ -72,4 +72,14 @@
     date datetime DEFAULT CURRENT_TIMESTAMP,
     level int(2) DEFAULT 3
     );
+
+    CREATE TABLE board (
+    idx int PRIMARY KEY AUTO_INCREMENT,
+    writer VARCHAR(15) NOT NULL,
+    subject VARCHAR(50) NOT NULL,
+    content VARCHAR(100),
+    date datetime DEFAULT CURRENT_TIMESTAMP,
+    hit int DEFAULT 0
+    );               
     ```
+
