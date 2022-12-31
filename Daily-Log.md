@@ -264,27 +264,32 @@
 <br>
 :blush: To-do : 
 
-    1. 
-    2. 
-    3.
+    1. 회원가입 시 환영페이지로 이동하기(Profile이랑 똑같아서 Profile로 이동함)
+    2. 회원가입 시 중복되는 아이디와 닉네임은 회원가입이 안되도록 설정
 
 <br>
 <br>
-:+1: Done : 
+:+1: Done : <br><br>
 
-    ;
-    
-
-<br>
-<br>
-:black_circle: Issue : 
+    1. 회원가입 시 환영페이지로 이동하는것 구현
 
     
 
 <br>
 <br>
-:receipt: review : 
+:black_circle: Issue : <br><br>
+
+    1. 모든 작업들이 이슈고 문제이다..
     
+
+<br>
+<br>
+:receipt: review : <br><br>
+
+    1. 중복값 확인하는데에 많은 어려움이 있었다. 3가지 방법정도가 생각났는데
+    2. 첫번째가 실시간으로 확인해주기 두번째가 중복확인 창띄어서 체크해주기
+    3. 세번째가 회원가입시에 repository->DB 확인작업 하기
+    4. 만만치가 않다..  
 
 <br>
 <br>
@@ -324,6 +329,42 @@
 
 * ### 홍태
 <br>
+:blush: To-do : <br><br>
+
+    1. 회원가입 시 중복되는 아이디와 닉네임은 회원가입이 안되도록 설정
+    2. HTML CSS 마무리작업 / 부가적인 기능들 및 화면구성하기
+
+
+<br>
+<br>
+:+1: Done : <br><br>
+
+    1. 회원가입 시 중복되는 아이디와 닉네임은 회원가입이 안되도록 설정
+
+
+<br>
+<br>
+:black_circle: Issue : <br><br>
+
+     1. 처음부터 끝까지
+
+<br>
+<br>
+:receipt: review : <br><br>
+    
+     1. 중복확인 기능을 넣으려고 하루를 다쏟은것같다.. 결국 완벽하진 않아보이지만
+     2. 세욱님과 교수님의 도움이 컷다(사실 세욱님이 다하심)
+     3. 이해를 잘하고..흐름만 잘알았더라면 나도 간단하게 생각했을텐데.. 아쉽다
+     4. 시간을 너무많이 할애한것도 아쉽다.. 아쉬움의 연속이다
+
+<br>
+<br>
+
+***
+
+### `22.12.31 (6일차)`<br>
+* ### 세욱
+<br>
 :blush: To-do : 
 
     1. 
@@ -347,6 +388,39 @@
 <br>
 :receipt: review : 
     
+
+<br>
+<br>
+
+* ### 홍태
+<br>
+:blush: To-do : <br><br>
+
+    1. login/Join/Profile 페이지 애니메이션 효과로 꾸미기
+    2. Join input box 안의 내용 움직이기
+
+
+<br>
+<br>
+:+1: Done : <br><br>
+
+    1. login/Join/Profile 페이지 애니메이션 효과로 꾸미기
+    2. Join input box 안의 내용 움직이기
+
+<br>
+<br>
+:black_circle: Issue : <br><br>
+
+     1. ❌ 
+
+<br>
+<br>
+:receipt: review : <br><br>
+    
+     1. 점심부터 Discord로 만나서 작업하였다. 기능은 없어도 화면에 뭐라도 좀 보여줘야
+     2. 될것같아서 애니메이션 효과를 좀알아보았다.
+     3. User관련된 background의 컨셉은 동일하게 하였으며 Join시 inputbox도 움직이게하였다
+     4. 물론 내가 머리를 짜내서 한건아니지만 CSS는 정말 대단하다
 
 <br>
 <br>
