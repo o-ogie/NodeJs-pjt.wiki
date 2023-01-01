@@ -260,6 +260,25 @@
 <br>
 <br>
 
+* ### 정민
+<br>
+:blush: To-do : 1.List게시글 클릭시 view로 넘어가기 
+                2.Modify구현하기  
+                3.시간남으면 delete구현 
+<br>
+<br>
+:+1: Done : 1,2완료! 3추가공부 필요.
+<br>
+<br>
+:black_circle: Issue :
+<br>
+<br>
+:receipt: review : 
+* write와 list작업을 거치고 나니까 modify작업이 비교적 수월했음.하지만 조금 더 연습이 필요함.
+* 작업날이 며칠 안남아서 delete는 세욱님이 작업을 해주셨다. 시간이 되면 따로 내가 직접 구현해봐야겠다.
+<br>
+<br>
+
 * ### 홍태
 <br>
 :blush: To-do : 
@@ -327,6 +346,34 @@
 <br>
 <br>
 
+* ### 정민
+<br>
+:blush: To-do : 
+
+    1. view페이지에서 수정,삭제 본인만 가능하게 하기
+    2. list.html, list.css 작업하기
+    3.
+
+<br>
+<br>
+:+1: Done : 1완료, 2미완성..
+
+    ;
+
+<br>
+<br>
+:black_circle: Issue : html,css를 오랜만에 하니 많이 기억도 안나서 시간효율이 굉장히 안나왔다..
+
+   
+<br>
+<br>
+:receipt: review : 
+view페이지에서 수정,삭제를 그 게시글을 작성한 본인한테만 버튼이 보이게끔 작업을 진행했다. 세욱님의 도움을 많이 받았다. nunjucks 문법이 익숙하지 않아서 힘들다..
+html,css 가 많이 부족하다는 것을 다시 한번 느꼈다. 공부를 많이 해야할 것 같다.
+
+
+<br>
+<br>
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
@@ -392,6 +439,34 @@
 <br>
 <br>
 
+* ### 정민
+<br>
+:blush: To-do : 
+
+    1. write,view,modify html,css작업 최대한 끝내보기
+    2. 
+    3.
+
+<br>
+<br>
+:+1: Done : 
+
+    ;
+    
+
+<br>
+<br>
+:black_circle: Issue : 
+
+    
+
+<br>
+<br>
+:receipt: review : 확실히 html내용이 없으니까 보여지는게 너무 없다.. 게시판을 위주로 작업하는 사이트들을 참고했는데 이런 홈페이지들은 광고창도있고 이미지도 많아서 뭔가 채워져있어보이게된다.. 작업물을 일관성있게 보이게 하기 위해선 홍태님이 꾸민 로그인페이지 백그라운드를 그대로 따와야 하나 싶다..
+    
+
+<br>
+<br>
 * ### 홍태
 <br>
 :blush: To-do : <br><br>
