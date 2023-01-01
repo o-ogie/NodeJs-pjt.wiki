@@ -24,17 +24,23 @@
 
 
 ## User
-* /login (get)
+* /login (get)<br><br>
+&nbsp;&nbsp;- login page
 
-* /login (post) 
+* /login (post)<br><br>
+&nbsp;&nbsp;- login page  
 
-* /join (get)
+* /join (get)<br><br>
+&nbsp;&nbsp;- join page
 
-* /join (post)
+* /join (post)<br><br>
+&nbsp;&nbsp;- join page
 
-* /profile
+* /profile<br><br>
+&nbsp;&nbsp;- profile page
 
-* /logout
+* /logout<br><br>
+&nbsp;&nbsp;- logout page
 
 
 ## Admin
@@ -58,6 +64,9 @@
         - Get /viewDel => 게시글 삭제
 
         - Post /viewMod => 게시글 수정
+
+
+## 사용 DB
 
     ```DB
     CREATE TABLE user (
