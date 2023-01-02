@@ -25,26 +25,38 @@
 
 ## User
 * /login (get)<br><br>
-&nbsp;&nbsp;- login page
-
 * /login (post)<br><br>
-&nbsp;&nbsp;- login page  
 
 ![login](https://user-images.githubusercontent.com/118948055/210192498-e835bc45-deeb-4a7b-92c7-82792d7cf40c.gif)
 
+- ID 와 PASSWORD 를 입력해야 로그인이 됩니다.
+- 정보가 다를경우 로그인을 할수없습니다.
 
 
 * /join (get)<br><br>
-&nbsp;&nbsp;- join page
-
 * /join (post)<br><br>
-&nbsp;&nbsp;- join page
+
+![join](https://user-images.githubusercontent.com/118948055/210192585-389714bb-32cf-4070-bd04-569223143421.gif)
+
+- 회원가입시 ID와 별명이 중복되면 회원가입 진행이 안됩니다.
+- 아무런정보를 입력하지 않으면 회원가입이 진행이 안됩니다.
+- 회원가입 진행이 완료되면 로그인이 자동으로 되며
+- 내정보를 가지고 프로필을 볼수있는 화면으로 이동합니다.
+
+
 
 * /profile<br><br>
-&nbsp;&nbsp;- profile page
+
+![profile](https://user-images.githubusercontent.com/118948055/210192690-d3892599-b37d-4803-9e0c-a53014a6aa42.gif)
+
+- 내정보들을 볼수있습니다. 각각 게시판 메인 작성글보기 로그아웃을 할수있습니다.
+
 
 * /logout<br><br>
-&nbsp;&nbsp;- logout page
+
+![logout](https://user-images.githubusercontent.com/118948055/210192778-44a2edaf-07f9-4457-a9fd-2818a85a86c8.gif)
+
+- 로그아웃 시 메인화면으로 이동합니다.
 
 
 ## Admin
