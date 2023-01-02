@@ -30,6 +30,10 @@
 * /login (post)<br><br>
 &nbsp;&nbsp;- login page  
 
+![login](https://user-images.githubusercontent.com/118948055/210192498-e835bc45-deeb-4a7b-92c7-82792d7cf40c.gif)
+
+
+
 * /join (get)<br><br>
 &nbsp;&nbsp;- join page
 
