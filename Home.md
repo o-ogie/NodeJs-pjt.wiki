@@ -22,8 +22,10 @@
 
 
 
+***
 
-## User
+
+## User<br><br>
 * /login (get)<br><br>
 * /login (post)<br><br>
 
@@ -31,6 +33,9 @@
 
 - ID 와 PASSWORD 를 입력해야 로그인이 됩니다.
 - 정보가 다를경우 로그인을 할수없습니다.
+
+
+***
 
 
 * /join (get)<br><br>
@@ -43,7 +48,7 @@
 - 회원가입 진행이 완료되면 로그인이 자동으로 되며
 - 내정보를 가지고 프로필을 볼수있는 화면으로 이동합니다.
 
-
+***
 
 * /profile<br><br>
 
@@ -57,6 +62,8 @@
 ![logout](https://user-images.githubusercontent.com/118948055/210192778-44a2edaf-07f9-4457-a9fd-2818a85a86c8.gif)
 
 - 로그아웃 시 메인화면으로 이동합니다.
+
+***
 
 
 ## Admin
