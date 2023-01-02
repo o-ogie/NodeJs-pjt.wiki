@@ -26,7 +26,10 @@
 
 * ### 정민
 <br>
-:blush: To-do : 게시판구현 담당을 맡음 1.board router 체크 및 관련 폴더,파일 생성 2.GET요청시 각 라우터 마다 res.render() 구현 3.server <-> mysql 응답구조 공부
+:blush: To-do : <br><br>게시판구현 담당을 맡음 
+     *1.board>router 체크 및 관련 폴더,파일 생성 
+     *2.GET요청시 각 라우터 마다 res.render() 구현 
+     *3.server <-> mysql 응답구조 공부
 <br>
 <br>
 :+1: Done : 1,2완료! 3추가공부 필요.
